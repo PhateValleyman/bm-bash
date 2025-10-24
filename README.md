@@ -17,7 +17,7 @@ A universal, colorful bookmark manager for your terminal. Quickly save and navig
 
 1. Download the script:
 ```bash
-curl -o ~/.bm.sh https://raw.githubusercontent.com/PhateValleyman/bm-bash/main/bm.sh
+curl -o ~/.bm.sh https://github.com/PhateValleyman/bm-bash/raw/refs/heads/master/bm.sh
 ```
 
 2. Add to your `~/.bashrc`:
